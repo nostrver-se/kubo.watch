@@ -43,6 +43,14 @@ export const Header = () => {
           Home
         </Link>
         <Link
+          to="/kubo"
+          className={`mr-6 hover:text-gray-900 dark:hover:text-white transition-colors ${
+            location.pathname === "/kubo" ? "font-bold" : ""
+          }`}
+        >
+          Kubo
+        </Link>
+        <Link
           to="/about"
           className={`mr-6 hover:text-gray-900 dark:hover:text-white transition-colors ${
             location.pathname === "/about" ? "font-bold" : ""
@@ -63,7 +71,7 @@ export const Header = () => {
         </a>
         <a
           className="dark:text-gray-100 hover:text-gray-700 dark:hover:text-gray-300 transition-colors"
-          href="https://github.com/atinux/content-wind"
+          href="https://github.com/nostrver-se/kubo.watch"
           title="GitHub"
           target="_blank"
           rel="noopener noreferrer"
