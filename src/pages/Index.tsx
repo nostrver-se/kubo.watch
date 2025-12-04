@@ -10,7 +10,7 @@ const Index = () => {
       <Hero />
       <Layout>
         <Prose>
-        <h1>Content Wind</h1>
+        <h1>Kubo</h1>
         <p>
           A lightweight theme to build a Markdown driven website, based on{" "}
           <a href="https://content.nuxt.com" target="_blank" rel="noopener noreferrer">
@@ -116,7 +116,7 @@ This first paragraph will be treated as the page meta description.`}</code>
 
         <h2 id="about">About</h2>
         <p>
-          This is a React-inspired version of Content Wind, showcasing the beautiful typography and
+          This is a React-inspired version of Kubo, showcasing the beautiful typography and
           clean design that makes content the star of your website. The minimal interface with
           carefully crafted spacing and typography creates an enjoyable reading experience.
         </p>

@@ -8,15 +8,15 @@ const About = () => {
         <h1>About</h1>
         <p>
           This is a React-inspired recreation of{" "}
-          <a href="https://content-wind.nuxt.space" target="_blank" rel="noopener noreferrer">
-            Content Wind
+          <a href="https://kubo.watch" target="_blank" rel="noopener noreferrer">
+            Kubo
           </a>
           , a beautiful and minimal theme for content-driven websites.
         </p>
 
         <h2>Design Philosophy</h2>
         <p>
-          Content Wind focuses on making your content shine. With carefully crafted typography,
+          Kubo focuses on making your content shine. With carefully crafted typography,
           generous spacing, and a clean interface, readers can focus on what matters most—your
           words.
         </p>
@@ -55,8 +55,8 @@ const About = () => {
 
         <h2>Get Started</h2>
         <p>
-          Want to create your own Content Wind-inspired site? Check out the{" "}
-          <a href="https://github.com/atinux/content-wind" target="_blank" rel="noopener noreferrer">
+          Want to create your own Kubo-inspired site? Check out the{" "}
+          <a href="https://github.com/nostrver-se/kubo.watch" target="_blank" rel="noopener noreferrer">
             original repository
           </a>{" "}
           or use this React version as a starting point for your next project.
