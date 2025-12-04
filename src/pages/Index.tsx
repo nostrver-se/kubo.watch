@@ -1,12 +1,15 @@
 import { Layout } from "@/components/Layout";
 import { Prose } from "@/components/Prose";
 import { Button } from "@/components/ui/button";
+import { Hero } from "@/components/Hero";
 import { ExternalLink } from "lucide-react";
 
 const Index = () => {
   return (
-    <Layout>
-      <Prose>
+    <>
+      <Hero />
+      <Layout>
+        <Prose>
         <h1>Content Wind</h1>
         <p>
           A lightweight theme to build a Markdown driven website, based on{" "}
@@ -118,7 +121,8 @@ This first paragraph will be treated as the page meta description.`}</code>
           carefully crafted spacing and typography creates an enjoyable reading experience.
         </p>
       </Prose>
-    </Layout>
+      </Layout>
+    </>
   );
 };
 
