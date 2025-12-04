@@ -14,7 +14,7 @@ export const Hero = () => {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: 'url("https://images.pexels.com/photos/3727509/pexels-photo-3727509.jpeg?auto=compress&cs=tinysrgb&w=1600")',
+          backgroundImage: 'url("https://images.pexels.com/photos/3768140/pexels-photo-3768140.jpeg?auto=compress&cs=tinysrgb&w=1600")',
         }}
       />
 
